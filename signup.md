@@ -2,7 +2,7 @@
 
 | 메소드 | 경로      | 설명     |
 | ------ | --------- | -------- |
-| POST   | /signupㅎ | 회원가입 |
+| POST   | /signup | 회원가입 |
 
 ### 요청 헤더
 
@@ -37,6 +37,22 @@ Content-Type: application/json
 ```json
 {
     "message": "Successfully Sign Up"
+}
+```
+
+#### 이미 이메일이 존재할 때 
+
+```json
+{
+    "message": "Already Exists email"
+}
+```
+
+#### 이미 닉네임이 존재할 때 
+
+```json
+{
+    "message": "Already Exists nickname"
 }
 ```
 
