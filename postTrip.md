@@ -11,9 +11,10 @@ Content-Type: application/json
 ```
 
 ### 요청 바디
-** *주의사항 : 여정 총 갯수와 places, dates, details, lats, longs, img_cnts, hash_tag_cnts 의 배열 길이가 같아야 한다.**
-** img_cnts : 각 게시물(#) 당 이미지 개수. #1 이미지 개수: 2개/ #2 이미지 개수: 3개 이면 [2,3]**
-** hash_tag_cnts : 각 게시물 당 해시태그 개수. 위와 동일**
+* **주의사항 : 여정 총 갯수와 places, dates, details, lats, longs, img_cnts, hash_tag_cnts 의 배열 길이가 같아야 한다.**
+*  **img_cnts : 각 게시물(#) 당 이미지 개수. #1 이미지 개수: 2개/ #2 이미지 개수: 3개 이면 [2,3]**
+*  **hash_tag_cnts : 각 게시물 당 해시태그 개수. 위와 동일** 
+
 ```json
 {
         "email"        : "유저 이메일 주소",
@@ -48,8 +49,9 @@ Content-Type: application/json
         "img"          : ["img1", "img2", "img3", "img4"],
         "share_users"  : ["nuli95@naver.com"]
 }
-** 위를 따르면 해시태그는 다음과 같이 분류된다. #1{춘천, 나들이, 그립다} #2{그리운집, 대추}**
 ```
+* **위의 예시를 따르면 해시태그는 다음과 같이 분류된다. #1{춘천, 나들이, 그립다} #2{그리운집, 대추}**
+
 ### 응답 바디
 
 #### 생성 성공
