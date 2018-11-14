@@ -36,7 +36,7 @@ Content-Type: application/json
 ### 요청 바디 예시
 ```json
 {
-        "email"        : "jihyun2@moji.com"
+        "email"        : "jihyun2@moji.com",
         "total_cnt"    : "2",
         "places"       : ["강원도 춘천시 후평동", "서울시 구로구 구로동"],
         "dates"        : ["2017-01-01", "2018-02-02"],
