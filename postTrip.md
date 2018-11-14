@@ -11,7 +11,9 @@ Content-Type: application/json
 ```
 
 ### 요청 바디
-**주의사항 : 여정 총 갯수와 places, dates, details, lats, longs, img_cnts, hash_tag_cnts 의 배열 길이가 같아야 한다.**
+** *주의사항 : 여정 총 갯수와 places, dates, details, lats, longs, img_cnts, hash_tag_cnts 의 배열 길이가 같아야 한다.**
+** img_cnts : 각 게시물(#) 당 이미지 개수. #1 이미지 개수: 2개/ #2 이미지 개수: 3개 이면 [2,3]**
+** hash_tag_cnts : 각 게시물 당 해시태그 개수. 위와 동일**
 ```json
 {
         "email"        : "유저 이메일 주소",
@@ -22,8 +24,8 @@ Content-Type: application/json
         "lats"         : "위도(배열)",
         "longs"        : "경도(배열)",
         "hash_tags"    : "해시태그(배열)",
-        "img_cnts"     : "이미지개수(배열)", // 각 게시물 당 이미지 개수. 1번 게시물 사진 2개/ 2번 게시물 사진 3개 이면 [2,3]
-        "hash_tag_cnts": "해시태그개수(배열)",// 각 게시물 당 해시태그 개수. 위와 동일
+        "img_cnts"     : "이미지개수(배열)", 
+        "hash_tag_cnts": "해시태그개수(배열)",
         "img"          : "이미지파일(배열)",
         "share_users"  : "권한 공유(배열)"
 }
@@ -31,7 +33,6 @@ Content-Type: application/json
 
 
 ### 요청 바디 예시
-
 ```json
 {
         "email"        : "jihyun2@moji.com"
@@ -43,10 +44,11 @@ Content-Type: application/json
         "longs"        : [0, 0],
         "hash_tags"    : ["춘천", "나들이", "그립다", "그리운집", "대추"],
         "img_cnts"     : [2, 2], 
-        "hash_tag_cnts": [3, 2], // 첫번째 게시물 해시태그 {춘천, 나들이, 그립다} 두번째 게시물 해시태그 {그리운집, 대추}
+        "hash_tag_cnts": [3, 2],
         "img"          : ["img1", "img2", "img3", "img4"],
         "share_users"  : ["nuli95@naver.com"]
 }
+** 위를 따르면 해시태그는 다음과 같이 분류된다. #1{춘천, 나들이, 그립다} #2{그리운집, 대추}**
 ```
 ### 응답 바디
 
