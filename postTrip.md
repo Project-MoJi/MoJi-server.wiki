@@ -11,7 +11,7 @@ Content-Type: application/json
 ```
 
 ### 요청 바디
-***주의사항 : 여정 총 갯수와 places, dates, details, lats, longs, img_cnts, hash_tag_cnts 의 배열 길이가 같아야 한다.**
+**주의사항 : 여정 총 갯수와 places, dates, details, lats, longs, img_cnts, hash_tag_cnts 의 배열 길이가 같아야 한다.**
 ```json
 {
         "email"        : 유저 이메일 주소,
