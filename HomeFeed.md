@@ -61,7 +61,7 @@ Content-Type: application/json
 
 ```json
 {
-    "message": "success"
+    "message": "Successfully get trips"
 }
 ```
 
@@ -69,7 +69,7 @@ Content-Type: application/json
 
 ```json
 {
-    "message": "Successfully Get Trip"
+    "message": "Fail to get trips"
 }
 ```
 
