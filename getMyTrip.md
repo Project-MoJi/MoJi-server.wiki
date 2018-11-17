@@ -79,6 +79,15 @@ email=:user_email
 }
 ```
 
+#### 로그인 실패
+
+```json
+{
+    "message": "Not Exists User"
+}
+```
+
+
 
 
 
