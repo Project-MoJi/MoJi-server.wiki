@@ -24,6 +24,7 @@ email=:user_email
             "_id": "프로젝트 고유 IDX (문자열)",
             "user_idx": "유저 고유 IDX (숫자)",
             "total_cnt": "총 여정 개수",
+            "like_cnt": "좋아요 개수",
             "representative_place": "대표 장소",
             "places": [
                 "첫번째 여정의 장소",
