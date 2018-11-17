@@ -1,6 +1,6 @@
 [위키 홈](https://github.com/Project-MoJi/MoJi-server/wiki/Home) 
 ***
-[홈피드] (https://github.com/Project-MoJi/MoJi-server/wiki/HomeFeed) 
+[홈피드](https://github.com/Project-MoJi/MoJi-server/wiki/HomeFeed) 
 ***
 [로그인](https://github.com/Project-MoJi/MoJi-server/wiki/signin)
 
