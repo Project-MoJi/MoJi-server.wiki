@@ -26,6 +26,7 @@ email=:user_email
             "total_cnt": "총 여정 개수",
             "like_cnt": "좋아요 개수",
             "representative_place": "대표 장소",
+            "write_time": "게시글 쓴 날짜",
             "places": [
                 "첫번째 여정의 장소",
                 "두번째 여정의 장소",
