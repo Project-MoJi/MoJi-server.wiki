@@ -70,6 +70,14 @@ Content-Type: application/json
 }
 ```
 
+#### 권한 공유 유저가 없는 경우
+
+```json
+{
+    "message": "Not Exist User (Share)"
+}
+```
+
 #### 잘못된 요청값이 들어간 경우
 
 ```json
