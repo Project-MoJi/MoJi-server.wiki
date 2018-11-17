@@ -17,18 +17,19 @@ Content-Type: application/json
 
 ```json
 {
-        "email"        : "유저 이메일 주소",
-        "total_cnt"    : "여정 총 갯수",
-        "places"       : "장소(배열)",
-        "dates"        : "날짜(배열)",
-        "details"      : "내용(배열)",
-        "lats"         : "위도(배열)",
-        "longs"        : "경도(배열)",
-        "hash_tags"    : "해시태그(배열)",
-        "img_cnts"     : "이미지개수(배열)", 
-        "hash_tag_cnts": "해시태그개수(배열)",
-        "img"          : "이미지파일(배열)",
-        "share_users"  : "권한 공유(배열)"
+        "email"                : "유저 이메일 주소",
+        "total_cnt"            : "여정 총 갯수",
+        "representative_place" : "대표 장소",
+        "places"               : "장소(배열)",
+        "dates"                : "날짜(배열)",
+        "details"              : "내용(배열)",
+        "lats"                 : "위도(배열)",
+        "longs"                : "경도(배열)",
+        "hash_tags"            : "해시태그(배열)",
+        "img_cnts"             : "이미지개수(배열)", 
+        "hash_tag_cnts"        : "해시태그개수(배열)",
+        "img"                  : "이미지파일(배열)",
+        "share_users"          : "권한 공유(배열)"
 }
 ```
 
@@ -36,18 +37,19 @@ Content-Type: application/json
 ### 요청 바디 예시
 ```json
 {
-        "email"        : "jihyun2@moji.com",
-        "total_cnt"    : "2",
-        "places"       : ["강원도 춘천시 후평동", "서울시 구로구 구로동"],
-        "dates"        : ["2017-01-01", "2018-02-02"],
-        "details"      : ["오랜만에 춘천 나들이~", "집에 다시 돌아가는 길.."],
-        "lats"         : [0, 0],
-        "longs"        : [0, 0],
-        "hash_tags"    : ["춘천", "나들이", "그립다", "그리운집", "대추"],
-        "img_cnts"     : [2, 2], 
-        "hash_tag_cnts": [3, 2],
-        "img"          : ["img1", "img2", "img3", "img4"],
-        "share_users"  : ["nuli95@naver.com"]
+        "email"                : "jihyun2@moji.com",
+        "total_cnt"            : "2",
+        "representative_place" : "경복궁",
+        "places"               : ["강원도 춘천시 후평동", "서울시 구로구 구로동"],
+        "dates"                : ["2017-01-01", "2018-02-02"],
+        "details"              : ["오랜만에 춘천 나들이~", "집에 다시 돌아가는 길.."],
+        "lats"                 : [0, 0],
+        "longs"                : [0, 0],
+        "hash_tags"            : ["춘천", "나들이", "그립다", "그리운집", "대추"],
+        "img_cnts"             : [2, 2], 
+        "hash_tag_cnts"        : [3, 2],
+        "img"                  : ["img1", "img2", "img3", "img4"],
+        "share_users"          : ["nuli95@naver.com"]
 }
 ```
 * **위의 예시를 따르면 해시태그는 다음과 같이 분류된다. #1{춘천, 나들이, 그립다} #2{그리운집, 대추}**
