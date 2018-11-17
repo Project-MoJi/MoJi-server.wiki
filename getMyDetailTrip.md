@@ -9,7 +9,7 @@
 ```
 Content-Type: application/json
 ```
-### 요청 파라미터
+### 요청 쿼리
 
 ```
 email=:user_email 
