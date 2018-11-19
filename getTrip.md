@@ -97,7 +97,7 @@ email=:email
 {
     "message": "Not Exists User"
 }
-
+```
 
 
 
@@ -165,7 +165,7 @@ lat=:lat&long=:long&email=:email
 {
     "message": "Not Exists User"
 }
-
+```
 
 
 
@@ -270,7 +270,7 @@ lat=:lat&long=:long&email=:email
 {
     "message": "Not Exists User"
 }
-
+```
 
 
 
