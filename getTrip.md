@@ -125,7 +125,7 @@ lat=:lat&long=:long&email=:email
     "message": "Successfully Get Trip",
     "result": [
         {
-            "total_trip_cnt" : 총 게시물 개수,
+            "total_trip_cnt" : "총 게시물 개수",
             "_id": "프로젝트 고유 IDX (문자열)",
             "place": "장소 이름",
             "lat": "위도",
