@@ -152,6 +152,14 @@ lat=:lat&long=:long&email=:email
 }
 ```
 
+#### 좋아요 가져오기 실패 (좋아요 순으로 정렬하여 가장 좋아요 수가 많은 것을 기준으로 함)
+
+```json
+{
+    "message": "Fail to get likes"
+}
+```
+
 #### 이메일이 존재하지 않을 때 
 ```json
 {
