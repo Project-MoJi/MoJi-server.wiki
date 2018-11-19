@@ -78,6 +78,12 @@ Content-Type: application/json
 }
 ```
 
+#### 이메일이 존재하지 않을 때 
+```json
+{
+    "message": "Not Exists User"
+}
+
 
 
 
