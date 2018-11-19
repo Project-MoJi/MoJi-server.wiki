@@ -9,6 +9,11 @@
 ```
 Content-Type: application/json
 ```
+### 요청 쿼리
+
+```
+email=:email
+```
 
 ### 응답 바디
 ```json
@@ -83,7 +88,7 @@ Content-Type: application/json
 {
     "message": "Not Exists User"
 }
-
+```
 
 
 
