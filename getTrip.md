@@ -11,6 +11,11 @@
 Content-Type: application/json
 ```
 
+### 요청 쿼리
+```
+email=:email
+```
+
 ### 응답 바디
 ```json
 {
@@ -86,6 +91,75 @@ Content-Type: application/json
     "message": "Fail to get likes"
 }
 ```
+
+#### 이메일이 존재하지 않을 때 
+```json
+{
+    "message": "Not Exists User"
+}
+
+
+
+
+## 지도에서 핀을 클릭했을 때 하나의 게시물만 보여주기
+
+| 메소드 | 경로   | 짧은 설명   |
+| ------ | ------ | ----------- |
+| GET   | /best| 특정 위치에 해당하는 가장 인기있는 게시물 불러오기|
+
+### 요청 헤더
+
+```
+Content-Type: application/json
+```
+
+### 요청 쿼리
+
+```
+lat=:lat&long=:long&email=:email
+```
+
+### 응답 바디
+```json
+{
+    "message": "Successfully Get Trip",
+    "result": [
+        {
+            "total_trip_cnt" : 총 게시물 개수,
+            "_id": "프로젝트 고유 IDX (문자열)",
+            "place": "장소 이름",
+            "lat": "위도",
+            "long": "경도",
+            "img_url": "대표이미지"
+        }
+    ]
+}
+```
+
+#### 가져오기 성공
+
+```json
+{
+    "message": "Successfully get trips"
+}
+```
+
+#### 가져오기 실패
+
+```json
+{
+    "message": "Fail to get trips"
+}
+```
+
+#### 이메일이 존재하지 않을 때 
+```json
+{
+    "message": "Not Exists User"
+}
+
+
+
 
 
 
@@ -104,7 +178,7 @@ Content-Type: application/json
 ### 요청 쿼리
 
 ```
-lat=:lat&long=:long
+lat=:lat&long=:long&email=:email
 ```
 
 ### 응답 바디
@@ -182,6 +256,12 @@ lat=:lat&long=:long
     "message": "Fail to get likes"
 }
 ```
+
+#### 이메일이 존재하지 않을 때 
+```json
+{
+    "message": "Not Exists User"
+}
 
 
 
