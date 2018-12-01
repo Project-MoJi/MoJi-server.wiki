@@ -7,7 +7,7 @@
 ### 요청 헤더
 
 ```
-Content-Type: application/json
+Content-Type: multipart/form-data
 ```
 
 ### 요청 바디
@@ -85,5 +85,13 @@ Content-Type: application/json
 ```json
 {
     "message": "Database Failure"
+}
+```
+
+#### 요청 바디의 주의사항에 맞지 않는 경우
+
+```json
+{
+    "message": "Not Matched Total Counts"
 }
 ```
