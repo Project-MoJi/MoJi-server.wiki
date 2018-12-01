@@ -10,11 +10,6 @@
 Content-Type: application/json
 ```
 
-### 요청 파라미터 
-
-```
-```
-
 ### 요청 바디
 
 ```json
