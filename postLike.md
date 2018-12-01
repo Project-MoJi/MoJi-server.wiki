@@ -13,15 +13,16 @@ Content-Type: application/json
 ### 요청 파라미터 
 
 ```
-trip_idx: 게시물 고유 idx
 ```
 
 ### 요청 바디
 
 ```json
 {
-    "email" : "이메일"
-}
+    "email" : "이메일",
+    "trip_idx": "게시물 고유 idx",
+    "content_num" : "좋아요한 여정의 순서(전체 = 0, 첫번째 = 1, 두번째 = 2...)"
+} 
 ```
 
 ### 응답 바디
