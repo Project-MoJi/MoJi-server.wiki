@@ -26,7 +26,9 @@ Content-Type: application/json
 
 ```json
 {
-    "message": "Login Success"
+    "message": "Login Success",
+    "nickname" : "닉네임",
+    "token" : "토큰값"
 }
 ```
 
@@ -34,7 +36,9 @@ Content-Type: application/json
 
 ```json
 {
-    "message": "Internal Server Error"
+    "message": "Internal Server Error",
+    "nickname" : "",
+    "token" : ""
 }
 ```
 
@@ -42,7 +46,9 @@ Content-Type: application/json
 
 ```json
 {
-    "message": "Login Failed"
+    "message": "Login Failed",
+    "nickname" : "",
+    "token" : ""
 }
 ```
 
